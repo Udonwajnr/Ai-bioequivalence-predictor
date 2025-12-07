@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of AI Bioequivalence Predictor",
+  "description": "An AI-powered web application that predicts the likelihood of bioequivalence between two drug formulations based on their physicochemical parameters.",
+  "requestFramePermissions": []
+}
